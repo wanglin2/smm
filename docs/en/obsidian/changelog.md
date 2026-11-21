@@ -1,5 +1,14 @@
 # Official Version
 
+## 0.2.14
+
+New:
+1. Markdown import improvements: 1. Support for parsing reference syntax (> xxx), converted to node notes; 2. Support for parsing level-1 paragraphs (converted to level-2 nodes); 3. Support for parsing level-1 references (converted to level-2 nodes, nested references within references converted to notes);
+2. When converting to, exporting to, or copying as Markdown files, local images added to nodes are now preserved and converted to Obsidian internal link format ![[]], while network images remain unchanged;
+3. Support for dragging multiple local files onto a node at once: if there are images, the first image will be added as the node image, and the rest will be added as files;
+4. When dragging files onto a node, if the current node text ends with a link, a "、" is automatically added as a separator;
+5. Added a [File] button to the toolbar, supporting click, drag, and selection from the repository to add files to a node;
+
 ## 0.2.13
 
 Fixes:
