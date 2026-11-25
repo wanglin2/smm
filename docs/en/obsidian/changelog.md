@@ -1,5 +1,21 @@
 # Official Version
 
+## 0.2.18
+
+Fixes:
+1. Fixed a critical issue where the performance optimization changes in version 0.2.11 caused abnormal behavior in the Fit to Canvas and Presentation Mode features;
+2. Fixed an issue where mind map files failed to load properly in tabs where the [md new tab preview as mind map] option was enabled;
+
+New:
+1. Support for directly previewing XMind files: drag an xmind file into the repository and click it to display it as a mind map;
+2. Dragging an xmind file into the repository and embedding it in an md document with ![[xxx.xmind]] now supports previewing as a mind map, with the option to specify the initial height of the preview area via ![[xxx.xmind#height=100]];
+3. Added a [Zoom to this branch] option to the node right-click context menu;
+
+## 0.2.17
+
+New:
+1. Support for importing XMind files;
+
 ## 0.2.14
 
 New:
