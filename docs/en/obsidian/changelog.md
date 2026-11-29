@@ -1,5 +1,16 @@
 # Official Version
 
+## 0.2.19
+
+Fixes:
+1. Fixed an issue where pasting into the node text edit box was sometimes incorrect. For example, when "[[111]]222" was copied from an md document, the paste result was "111222";
+2. Fixed an issue where checking for updates did not take effect (when a new version is available, a pop-up reminder appears when opening the software - mind map view, and you can click "Don't remind again"; plugin settings - check for updates);
+3. Optimized code and improved performance;
+
+New:
+1. Added a PDF auto-excerpt feature: when the PDF plugin is installed and the PDF auto-copy function is enabled, click [PDF Auto Excerpt] in the right-click menu of the mind map canvas, then activate a node. Subsequently, copy operations performed in the PDF will automatically create the copied content as child nodes of that node;
+2. The exit buttons in the upper-left corner of the canvas now support displaying multiple buttons simultaneously. Currently, all buttons are: exit Zen mode, exit fill-in-the-blank mode, exit PDF++ auto excerpt, and the rainbow theme refresh button.
+
 ## 0.2.18
 
 Fixes:
