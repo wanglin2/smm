@@ -1,5 +1,9 @@
 # Official Version
 
+## 0.2.20
+
+Added: Support for exporting XMind files;
+
 ## 0.2.19
 
 Fixes:
