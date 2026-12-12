@@ -1,5 +1,16 @@
 # Official Version
 
+## 0.2.21
+
+Fixes:
+1. Fixed the issue where links added to summary nodes were not recognized as backlinks;
+2. Fixed the issue where summary text could not be searched in Obsidian search;
+3. Fixed the issue where images in summary nodes were not saved to the md source file;
+
+Pro Edition:
+1. Added support for exporting to high-definition PDF files;
+2. Added support for aligning sibling nodes (entry: Edit page - right-side settings sidebar);
+
 ## 0.2.20
 
 Added: Support for exporting XMind files;

@@ -9,52 +9,86 @@
 // ================================================================
 const features = [
   {
+    id: 31,
+    title: "Sibling Node Alignment",
+    sinceVersion: "v0.2.21",
+    description:
+      "1. On the edit page, in the right settings sidebar, you can click to enable the sibling node alignment feature. This setting takes effect for all mind map files; 2. Once enabled, nodes at the same level will have consistent widths; 3. You can set the initial node width in the settings; 4. After adding or editing nodes, the widths will not automatically align; you need to click the canvas right-click menu - Sibling Node Alignment; 5. You can drag to adjust node width, and it will automatically align after dragging; 5. If alignment is not needed, you can click the canvas right-click menu to remove all custom node widths with one click;",
+    media: [
+      {
+        type: "image",
+        url: "./assets/images/0.2.21/3.gif",
+      },
+    ],
+  },
+  {
+    id: 30,
+    title: "Export as High-Definition PDF File",
+    sinceVersion: "v0.2.21",
+    description:
+      "1. Supports exporting as high-definition PDF files, with the PDF size matching the actual size of the mind map; 2. Paginated export is not supported;",
+    media: [
+      {
+        type: "image",
+        url: "./assets/images/0.2.21/1.gif",
+      },
+      {
+        type: "image",
+        url: "./assets/images/0.2.21/2.gif",
+      },
+    ],
+  },
+  {
     id: 29,
     title: "Brainstorming Mode",
     sinceVersion: "v0.2.13",
-    description: "The number of ideas in the brainstorming mode is unlimited, and the non version can add up to 5 ideas at the same time.",
+    description:
+      "The number of ideas in the brainstorming mode is unlimited, and the non version can add up to 5 ideas at the same time.",
     media: [
       {
         type: "image",
         url: "./assets/images/0.2.13/1.gif",
-      }
-    ]
+      },
+    ],
   },
   {
     id: 28,
     title: "Color Picker",
     sinceVersion: "v0.2.11",
-    description: "1.Support using more color schemes: gradient color, traditional Chinese color, and so on.<br/>2.Support using color picker.",
+    description:
+      "1.Support using more color schemes: gradient color, traditional Chinese color, and so on.<br/>2.Support using color picker.",
     media: [
       {
         type: "image",
         url: "./assets/images/0.2.11/2.gif",
-      }
-    ]
+      },
+    ],
   },
   {
     id: 27,
     title: "Node Tag",
     sinceVersion: "v0.2.11",
-    description: "1.Support adding node tags in the dialog window.<br/>2.Support recording up to 20 tags.",
+    description:
+      "1.Support adding node tags in the dialog window.<br/>2.Support recording up to 20 tags.",
     media: [
       {
         type: "image",
         url: "./assets/images/0.2.11/3.gif",
-      }
-    ]
+      },
+    ],
   },
   {
     id: 26,
     title: "Node Description",
     sinceVersion: "v0.2.11",
-    description: "Support adding node description.<br/>Entry: Right-click menu of the node.",
+    description:
+      "Support adding node description.<br/>Entry: Right-click menu of the node.",
     media: [
       {
         type: "image",
         url: "./assets/images/0.2.11/1.gif",
-      }
-    ]
+      },
+    ],
   },
   {
     id: 25,
