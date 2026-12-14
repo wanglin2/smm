@@ -1,5 +1,17 @@
 # Official Version
 
+## 0.2.22
+
+Fixes:
+1. Fixed the issue where node text displayed abnormally when inserting an editable mind map using a code block in an md document while using the Blue Topaz theme;
+
+New:
+1. Added a shortcut key hint in the upper-left corner of the outline sidebar;
+2. Optimized the outline shortcut key text and added a hint for inserting a child node;
+3. The sidebar outline and full-screen outline now support switching the currently focused node with the up and down arrow keys;
+4. Node images can be dragged to other nodes;
+5. Added support for displaying PDF++ plugin excerpt images: when an excerpt link copied from the PDF++ plugin (![[book.pdf#rect=...]]) is added to a node, it is automatically parsed and displayed as a node image (if the node already has an image, it is ignored);
+
 ## 0.2.21
 
 Fixes:
