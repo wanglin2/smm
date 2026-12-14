@@ -17,7 +17,7 @@ const features = [
     media: [
       {
         type: "image",
-        url: "./assets/images/0.2.21/3.gif",
+        url: "./assets/images/0.2.21/1.gif",
       },
     ],
   },
@@ -30,11 +30,11 @@ const features = [
     media: [
       {
         type: "image",
-        url: "./assets/images/0.2.21/1.gif",
+        url: "./assets/images/0.2.21/2.gif",
       },
       {
         type: "image",
-        url: "./assets/images/0.2.21/2.gif",
+        url: "./assets/images/0.2.21/3.gif",
       },
     ],
   },
